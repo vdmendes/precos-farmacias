@@ -1,0 +1,31 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+REDE,texto,100,ARAUJO,"Codigo da rede: RAIA, DROGASIL, PANVEL, ARAUJO, PAGUEMENOS, EXTRAFARMA, DSP, PACHECO, SAOJOAO."
+GRUPO_EMPRESARIAL,texto,100,Araujo,Grupo dono da rede. Redes do mesmo grupo repetem catalogo/preco: contar por grupo (RD Saude = Raia+Drogasil; Pague Menos = Pague Menos+Extrafarma; DPSP = DSP+Pacheco).
+EAN,texto,100,7891142985200,"Codigo de barras (GTIN) da apresentacao, como texto de 13 digitos. Chave de ligacao entre CMED, redes e BPS (o BPS nao tem EAN)."
+PRODUTO,texto,100,SEMAVY,Nome comercial em maiusculas (CMED).
+APRESENTACAO,texto,100,"1,34 MG/ML SOL INJ SC CT CAR VD TRANS X 1,5 ML + CAN APLIC +","Texto da apresentacao na CMED (concentracao, volume, caneta/comprimidos)."
+VIA,texto,100,injetavel,Via de administracao: injetavel (caneta) ou oral (comprimido).
+STATUS,texto,100,indisponivel,"Resultado da consulta: ok, nao_encontrado, indisponivel (sem estoque; vale se ha preco de vitrine), exige_cep, bloqueado, duvida. Na tabela consolidada ja considera a curadoria."
+PRECO,numerico,51,423.27,"Preco de vitrine, R$, sem login/CPF (sem desconto de laboratorio). Vazio se nao ha preco. Em bps_*: ver PRECO_UNITARIO."
+PRECO_DE,numerico,29,410.37,"Preco ""de"" (cheio, riscado) mostrado no site, R$. Igual a PRECO quando nao ha desconto. Usado tambem para inferir a aliquota implicita."
+PMC_MAX_REF,numerico,100,1314.37,"PMC de referencia do EAN (CMED, ICMS 18%), R$. Base de RAZAO_PMC."
+RAZAO_PMC,numerico,51,0.322,PRECO / PMC_MAX_REF (PMC a 18%).
+ALIQUOTA_IMPLICITA,texto,100,18%,"Aliquota de ICMS que a rede cobra, inferida pelo preco (ou PRECO_DE) do Ozempic/Wegovy contra o PMC da CMED (tolerancia R$ 0,05). Reflete a UF do IP do visitante."
+PMC_UF,numerico,100,1314.37,"PMC da CMED na ALIQUOTA_IMPLICITA da rede, R$."
+RAZAO_PMC_UF,numerico,51,0.3122,"PRECO / PMC_UF. 1,000 = no teto; produtos e marcas tem fator proprio, igual entre redes."
+DESCONTO_SITE,numerico,27,0.0,1 - PRECO/PRECO_DE (so para preco valido). Desconto comercial visivel no site.
+PRECO_VALIDO,booleano,100,False,"True se STATUS e ok/indisponivel, ha PRECO e DISPONIVEL <> nao. So estas linhas entram nas estatisticas."
+PRECO_POR_MG,numerico,51,210.5821,"PRECO / MG_TOTAL_CAIXA, R$ por mg."
+ALERTA,texto,0,,"Alerta automatico: ""acima do PMC da UF"" (razao > 1,005) ou ""abaixo de 35% do PMC"". Limpo quando ha correcao de curadoria."
+DISPONIVEL,texto,28,sim,sim/nao: ha estoque no catalogo. Preco sem estoque (nao) e preco antigo e nao entra como valido.
+PRECO_MIN_SELLERS,numerico,27,410.37,"Menor preco entre os sellers com estoque, R$ (VTEX)."
+EAN_SITE,texto,28,7891142985200,EAN que o site mostra para o produto achado.
+EAN_CONFIRMADO,texto,23,sim,O site confirmou o EAN consultado (sim/nao).
+PRODUTO_SITE,texto,51,"Semavy 0,25mg + 0,5mg Solução Injetável com 1 Caneta Aplicad",Nome do produto como aparece no site.
+SELLER,texto,28,Drogaria São Paulo,"Vendedor do preco (marketplace). Quando ha varios, vale o seller padrao."
+URL,texto,51,https://www.araujo.com.br/semavy-025mg--05mg-solucao-injetav,Pagina do produto na rede.
+DATA,texto,100,2026-12-02 11:40,Data e hora da consulta (horario local).
+OBS,texto,100,página sem preço; botão AVISE-ME (indisponível),"Observacao livre da coleta (ex.: ""2 sellers; PRECO e o do seller padrao"")."
+STATUS_ORIGINAL,texto,100,indisponivel,STATUS do log antes da correcao de curadoria (preenchido so quando houve correcao).
+CORRECAO,texto,2,"Alerta tratado: R$ 423,27 = 31,2% do PMC da UF, mas a Panvel",Motivo da correcao de curadoria (raw/<subst>/curadoria/correcoes_precos.csv); vazio se nao houve.
+ARQUIVO,texto,100,agente/ARAUJO/coleta_log_ARAUJO.csv,Arquivo de log de origem da linha.

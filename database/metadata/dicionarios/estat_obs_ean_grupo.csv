@@ -1,0 +1,10 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+EAN,texto,100,7891142985200,"Codigo de barras (GTIN) da apresentacao, como texto de 13 digitos. Chave de ligacao entre CMED, redes e BPS (o BPS nao tem EAN)."
+GRUPO_EMPRESARIAL,texto,100,DPSP,Grupo dono da rede. Redes do mesmo grupo repetem catalogo/preco: contar por grupo (RD Saude = Raia+Drogasil; Pague Menos = Pague Menos+Extrafarma; DPSP = DSP+Pacheco).
+PRECO,numerico,100,410.37,"Preco de vitrine, R$, sem login/CPF (sem desconto de laboratorio). Vazio se nao ha preco. Em bps_*: ver PRECO_UNITARIO."
+R_PF,numerico,100,0.4188,Preco do varejo / PF da UF do grupo (mesmo teto do governo).
+R_PMC,numerico,100,0.3122,Preco do varejo / PMC da UF do grupo (elimina a diferenca de ICMS).
+N_REDES,numerico,100,2,Numero de redes do grupo com preco valido.
+REDES,texto,100,DSP+PACHECO,Redes do grupo usadas (separadas por +).
+PRODUTO,texto,100,SEMAVY,Nome comercial em maiusculas (CMED).
+ROTULO,texto,100,"Semavy 1,34 mg/mL x 1,5 mL","Produto + apresentacao, legivel (ex.: Ozempic 1,34 mg/mL x 1,5 mL)."

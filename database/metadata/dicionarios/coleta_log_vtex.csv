@@ -1,0 +1,18 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+SITE,texto,100,https://www.drogariasaopaulo.com.br,URL base do site da rede.
+EAN,texto,100,7897705202548,"Codigo de barras (GTIN) da apresentacao, como texto de 13 digitos. Chave de ligacao entre CMED, redes e BPS (o BPS nao tem EAN)."
+STATUS,texto,100,ok,"Resultado da consulta: ok (EAN achado com estoque), indisponivel (achado sem estoque), nao_encontrado, duvida, bloqueado."
+EAN_SITE,texto,81,7897705202548,EAN que o site mostra para o produto achado.
+PRODUTO_SITE,texto,81,"Ozempic Semaglutida 0,25/0,5mg Solução Injetável 1,5ml + 6 a",Nome do produto como aparece no site.
+PRECO,numerico,81,1314.38,"Preco de vitrine, R$, sem login/CPF (sem desconto de laboratorio). Vazio se nao ha preco. Em bps_*: ver PRECO_UNITARIO."
+PRECO_DE,numerico,81,1314.38,"Preco ""de"" (cheio, riscado) mostrado no site, R$. Igual a PRECO quando nao ha desconto. Usado tambem para inferir a aliquota implicita."
+DISPONIVEL,texto,81,sim,sim/nao: ha estoque no catalogo. Preco sem estoque (nao) e preco antigo e nao entra como valido.
+URL,texto,81,https://www.drogariasaopaulo.com.br/ozempic-1-34mg-ml--1-5-d,Pagina do produto na rede.
+DATA,texto,100,2026-12-02 18:04,Data e hora da consulta (horario local).
+REDE,texto,100,DSP,Codigo da rede.
+OBS,texto,43,EAN confirmado na API,"Observacao livre da coleta (ex.: ""2 sellers; PRECO e o do seller padrao"")."
+BUSCA,texto,100,EAN,Tipo de consulta: EAN (busca pelo codigo) ou TERMO (descoberta por palavra).
+TERMO,texto,60,semaglutida,Termo de busca quando BUSCA = TERMO; vazio quando BUSCA = EAN.
+NA_LISTA_CMED,texto,100,sim,sim/nao: o EAN achado esta entre os 48 EAN da CMED (recalculado na ingestao).
+SELLER,texto,81,Drogaria São Paulo,"Vendedor do preco (marketplace). Quando ha varios, vale o seller padrao."
+PRECO_MIN_SELLERS,numerico,78,1314.38,"Menor preco entre os sellers com estoque, R$ (VTEX)."

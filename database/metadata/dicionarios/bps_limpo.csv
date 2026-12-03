@@ -1,0 +1,41 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+ITEM,numerico,100,1,Numero do item na compra.
+CATMAT,texto,100,611249,Codigo CATMAT do material (7 de semaglutida; ver bps_catmat).
+DATA_COMPRA,texto,100,2026-10-21,Data da compra.
+QUANTIDADE,numerico,100,14,Quantidade comprada (unidades de fornecimento). Em bps_resumo*: soma no grupo.
+PRECO_UNITARIO,numerico,100,1051.62,"Preco por unidade de fornecimento, R$: por caneta (injetavel, TBTE) ou por comprimido (oral)."
+UNID_FORNEC,texto,100,TBTE,Unidade de fornecimento (TBTE = caneta/tubete; COMPR = comprimido).
+CAPACIDADE_UNID,numerico,100,0.0,"Capacidade da unidade, mL (quando informada)."
+UNID_MEDIDA,texto,76,ML,Unidade de medida da capacidade.
+UASG,texto,100,090131,Codigo da unidade compradora.
+NOME_UASG,texto,100,ESP-DEPTO.REG.SAUDE - DRS-VII CAMPINAS,Nome da unidade compradora.
+UF,texto,100,SP,UF da unidade compradora.
+ESFERA,texto,100,E,Esfera (federal/estadual/municipal).
+MODALIDADE,numerico,100,5,Modalidade de compra.
+FORMA,texto,100,SISPP,Forma de compra.
+FORNECEDOR,texto,100,PORTAL LTDA,Fornecedor vencedor.
+MARCA,texto,100,"WEGOVY 2,4MG - NOVO NORDISK",Marca informada na compra (texto livre).
+ID_COMPRA,texto,100,9013105001632026,Identificador da compra.
+DESCRICAO_DETALHADA,texto,100,"Semaglutida concentração: 3,2, forma farmacêutica: solução i",Descricao do item (texto livre).
+VALOR,numerico,100,14722.679999999998,"Preco em R$ (cmed_semaglutida_aliquotas) ou valor total da compra, QUANTIDADE x PRECO_UNITARIO, R$ (bps_limpo)."
+ANO,numerico,100,2026,Ano da compra.
+VIA,texto,100,injetavel,Via de administracao: injetavel (caneta) ou oral (comprimido).
+CONC_MG_ML,numerico,78,3.2,"Concentracao da solucao injetavel, mg/mL (0,68; 1,34; 2,27; 3,2). Vazio para oral."
+MG_COMPRIMIDO,numerico,22,3.0,"Dose do comprimido, mg (3, 7 ou 14). Vazio para injetavel."
+ML_CANETA,numerico,75,3.0,"Volume da caneta, mL (1,5 ou 3). Vazio para oral."
+ML_INFERIDO,booleano,100,True,"True se ML_CANETA foi inferido pela concentracao (0,68 -> 1,5; 2,27 e 3,2 -> 3 mL)."
+MARCA_NORM,texto,67,WEGOVY,"Marca normalizada a partir de MARCA + descricao; ""(EMS, provavel)"" etc. quando so o fabricante e conhecido; vazio se nao identificada."
+PF_REF,numerico,100,1887.72,"PF CMED (ICMS 18%) do produto de referencia do grupo, R$ (por caneta ou por comprimido)."
+PMC_REF,numerico,100,2532.31,"PMC de referencia da mesma via/concentracao/volume (menor PMC_18 entre Ozempic/Wegovy/Rybelsus), R$. Em tabelas do BPS: PMC CMED do produto de referencia do grupo."
+VOLUME_FORA_DA_CMED,booleano,100,False,True se o volume da caneta nao existe na CMED para a concentracao (usa-se o PF da concentracao).
+ALIQ_UF,numerico,100,0.18,Aliquota interna de ICMS da UF compradora (fracao).
+PF_UF,numerico,100,1887.72,"PF ajustado ao ICMS da UF: PF_REF x 0,82 / (1 - ALIQ_UF), R$."
+RAZAO_PF,numerico,100,0.5571,PRECO_UNITARIO / PF_REF.
+RAZAO_PF_UF,numerico,100,0.5571,PRECO_UNITARIO / PF_UF. Acima de 1 = pagou acima do teto do PF.
+UNID_INCOMPATIVEL,booleano,100,False,Flag: unidade nao bate com a via (injetavel fora de TBTE; oral em COMPR com preco > R$ 100).
+CATMAT_INCONSISTENTE,booleano,100,False,Flag: CATMAT oral com caneta ou marca injetavel.
+ERRO_ESCALA,booleano,100,False,Flag: preco < 5% ou > 5x o PF_UF (erro de digitacao/unidade).
+VALIDA,booleano,100,True,True se nenhuma flag de erro e preco > 0.
+GRUPO,texto,100,inj 3.2 mg/mL x 3.0 mL (por caneta),Grupo comparavel: via x concentracao x volume (por caneta) ou dose (por comprimido).
+OUTLIER,booleano,100,False,"Flag: fora de Q1-1,5 IQR / Q3+1,5 IQR dentro do GRUPO (regra da NT 13/2025-DESID; grupos com >= 5 compras)."
+USO_ESTATISTICA,booleano,100,True,True se VALIDA e nao OUTLIER: entra nos resumos.

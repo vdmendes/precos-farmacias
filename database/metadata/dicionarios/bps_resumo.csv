@@ -1,0 +1,22 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+VIA,texto,100,injetavel,Via de administracao: injetavel (caneta) ou oral (comprimido).
+GRUPO,texto,100,inj 0.68 mg/mL x 1.5 mL (por caneta),Grupo comparavel: via x concentracao x volume (por caneta) ou dose (por comprimido).
+N_COMPRAS,numerico,100,8,Numero de compras.
+N_ORGAOS,numerico,100,8,Numero de unidades compradoras (UASG).
+N_UF,numerico,100,6,Numero de UF compradoras.
+QUANTIDADE,numerico,100,1643,Quantidade comprada (unidades de fornecimento). Em bps_resumo*: soma no grupo.
+MIN,numerico,100,580.0,"Menor preco unitario, R$."
+P25,numerico,100,595.845,"Percentil 25 do preco unitario, R$."
+MEDIANA,numerico,100,729.11,"Mediana do preco unitario, R$."
+P75,numerico,100,766.54,"Percentil 75 do preco unitario, R$."
+MAX,numerico,100,799.25,"Maior preco unitario, R$."
+MEDIA_POND,numerico,100,745.642,"Media ponderada pela quantidade, R$."
+VALOR_TOTAL,numerico,100,1225089.85,"Soma de QUANTIDADE x PRECO_UNITARIO, R$."
+PF_REF,numerico,100,979.8,"PF CMED (ICMS 18%) do produto de referencia do grupo, R$ (por caneta ou por comprimido)."
+PMC_REF,numerico,100,1314.37,"PMC de referencia da mesma via/concentracao/volume (menor PMC_18 entre Ozempic/Wegovy/Rybelsus), R$. Em tabelas do BPS: PMC CMED do produto de referencia do grupo."
+RAZAO_PF_MEDIANA,numerico,100,0.7441,MEDIANA / PF_REF.
+RAZAO_PF_POND,numerico,100,0.761,MEDIA_POND / PF_REF.
+RAZAO_PF_UF_MEDIANA,numerico,100,0.7313,Mediana de RAZAO_PF_UF (cada compra contra o PF da sua UF).
+PCT_COMPRAS_ACIMA_PF,numerico,100,0.0,Fracao das compras acima do PF da UF.
+N_ACIMA_PF,numerico,100,0,Numero de compras acima do PF da UF.
+ULTIMA_COMPRA,texto,100,2026-09-22,Data da compra mais recente.

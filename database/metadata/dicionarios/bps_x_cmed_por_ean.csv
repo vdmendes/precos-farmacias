@@ -1,0 +1,28 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+PRIORIDADE,numerico,100,1,"Ordem de coleta: 1 = Ozempic, Wegovy e Rybelsus (referencias); numeros maiores = marcas mais novas."
+EAN,texto,100,7897705202548,"Codigo de barras (GTIN) da apresentacao, como texto de 13 digitos. Chave de ligacao entre CMED, redes e BPS (o BPS nao tem EAN)."
+PRODUTO,texto,100,OZEMPIC,Nome comercial em maiusculas (CMED).
+APRESENTACAO,texto,100,"1,34 MG/ML SOL INJ CT X 1 CAR VD TRANS X 1,5 ML + 1 SIST APL","Texto da apresentacao na CMED (concentracao, volume, caneta/comprimidos)."
+LABORATORIO,texto,100,NOVO NORDISK FARMACÊUTICA DO BRASIL LTDA,Laboratorio titular do registro (CMED).
+TIPO_DE_PRODUTO,texto,100,Biológico,"Tipo na CMED (Biologico, Novo, Similar, Generico etc.)."
+VIA,texto,100,injetavel,Via de administracao: injetavel (caneta) ou oral (comprimido).
+CANETAS_CAIXA,numerico,75,1.0,Numero de canetas na embalagem.
+COMPRIMIDOS_CAIXA,numerico,25,10.0,Numero de comprimidos na embalagem.
+PF_18,numerico,100,979.8,"Preco de Fabrica CMED com ICMS de 18%, R$ (teto de venda ao governo; sem PMVG, e o teto publico)."
+PMC_18,numerico,100,1314.37,"Preco Maximo ao Consumidor CMED com ICMS de 18%, R$."
+GRUPO,texto,100,inj 1.34 mg/mL x 1.5 mL (por caneta),Grupo comparavel: via x concentracao x volume (por caneta) ou dose (por comprimido).
+BPS_N_COMPRAS,numerico,100,43,Compras do grupo do EAN no BPS (so as usadas na estatistica).
+BPS_N_ORGAOS,numerico,100,28,Unidades compradoras do grupo.
+BPS_QUANTIDADE,numerico,100,12548,Quantidade comprada no grupo.
+BPS_MIN,numerico,100,380.0,Menor preco unitario do grupo.
+BPS_P25,numerico,100,646.03,P25 do grupo.
+BPS_MEDIANA,numerico,100,750.86,Mediana do preco unitario do grupo (R$ por caneta/comprimido).
+BPS_P75,numerico,100,927.79,P75 do grupo.
+BPS_MAX,numerico,100,1344.68,Maior preco do grupo.
+BPS_MEDIA_POND,numerico,100,875.0146931781958,Media ponderada do grupo.
+BPS_ULTIMA_COMPRA,texto,100,2026-09-17,Ultima compra do grupo.
+BPS_MEDIANA_POR_EMBALAGEM,numerico,100,750.86,"BPS_MEDIANA x unidades da embalagem CMED (canetas ou comprimidos/caixa), R$: comparavel ao PF_18 do EAN."
+RAZAO_BPS_PF,numerico,100,0.766,BPS_MEDIANA_POR_EMBALAGEM / PF_18 do EAN.
+TEM_COMPRA_NO_BPS,booleano,100,True,"True se o grupo do EAN tem compras no BPS (a ligacao e por grupo, nao por EAN)."
+BPS_N_MARCA,numerico,65,9.0,Compras do grupo cuja marca normalizada e o produto do EAN.
+BPS_MEDIANA_MARCA,numerico,65,632.19,Mediana do preco unitario dessas compras.

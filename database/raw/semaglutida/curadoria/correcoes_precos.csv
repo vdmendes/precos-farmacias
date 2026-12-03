@@ -1,0 +1,10 @@
+REDE,EAN,STATUS_CORRIGIDO,MOTIVO
+DROGASIL,7897705203583,duvida,"R$ 445,00 e o valor do desconto de laboratorio (CPF) do Poviztra 0,25 mg na mesma rede; o Extensior 1 mg custa o mesmo que o Poviztra 1 mg (R$ 1.031,73), logo o preco cheio esperado e ~R$ 868,37. Excluido das estatisticas."
+ARAUJO,7896004798059,ok,"Marcado duvida pelo agente (45% do PMC). Confirmado: a Drogasil cobra R$ 1.232,83 = 1,031 x R$ 1.195,24, a mesma razao de todos os outros produtos entre as duas redes; e a Ozivy 1 mg de 1 caneta fica em 50,5% do PMC. Preco real."
+DROGASIL,7891142985200,indisponivel,"Alerta tratado: R$ 423,27 = 31,2% do PMC da UF, mas a Panvel cobra a mesma razao (31,2%) e o Ozivy 1,5 mL equivalente fica em 410,94. A CMED cadastrou a caneta de 1,5 mL com o mesmo PMC da de 3 mL; o mercado pratica cerca da metade. Preco real, mantido."
+PANVEL,7891142985200,ok,"Alerta tratado: ver DROGASIL. Mesma razao (31,2%) em duas redes independentes. Preco real, mantido."
+RAIA,7891142985200,ok,"Marcado duvida pelo agente (32% do PMC). Mesma razao de 31,2% da Panvel e da Drogasil, redes independentes; mesmo preco da Drogasil (mesmo grupo RD). Preco real."
+DSP,7891142985200,ok,"Alerta tratado: ver DROGASIL. Mesma razao de 31,2% do PMC da UF em outras redes independentes. Preco real, mantido."
+PACHECO,7891142985200,ok,"Alerta tratado: ver DROGASIL. Mesma razao de 31,2% do PMC da UF em outras redes independentes. Preco real, mantido."
+PAGUEMENOS,7891142985200,indisponivel,"Alerta tratado: ver DROGASIL. Mesma razao de 31,2% do PMC da UF em outras redes independentes. Preco real, mantido."
+EXTRAFARMA,7891142985200,indisponivel,"Alerta tratado: ver DROGASIL. Mesma razao de 31,2% do PMC da UF em outras redes independentes. Preco real, mantido."

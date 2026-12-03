@@ -1,0 +1,19 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+ITEM,numerico,100,1,Numero do item na compra.
+CATMAT,texto,100,611249,Codigo CATMAT do material (7 de semaglutida; ver bps_catmat).
+DATA_COMPRA,texto,100,2026-10-21,Data da compra.
+QUANTIDADE,numerico,100,14,Quantidade comprada (unidades de fornecimento). Em bps_resumo*: soma no grupo.
+PRECO_UNITARIO,numerico,100,1051.62,"Preco por unidade de fornecimento, R$: por caneta (injetavel, TBTE) ou por comprimido (oral)."
+UNID_FORNEC,texto,100,TBTE,Unidade de fornecimento (TBTE = caneta/tubete; COMPR = comprimido).
+CAPACIDADE_UNID,numerico,100,0,"Capacidade da unidade, mL (quando informada)."
+UNID_MEDIDA,texto,76,ML,Unidade de medida da capacidade.
+UASG,texto,100,090131,Codigo da unidade compradora.
+NOME_UASG,texto,100,ESP-DEPTO.REG.SAUDE - DRS-VII CAMPINAS,Nome da unidade compradora.
+UF,texto,100,SP,UF da unidade compradora.
+ESFERA,texto,100,E,Esfera (federal/estadual/municipal).
+MODALIDADE,numerico,100,5,Modalidade de compra.
+FORMA,texto,100,SISPP,Forma de compra.
+FORNECEDOR,texto,100,PORTAL LTDA,Fornecedor vencedor.
+MARCA,texto,100,"WEGOVY 2,4MG - NOVO NORDISK",Marca informada na compra (texto livre).
+ID_COMPRA,texto,100,9013105001632026,Identificador da compra.
+DESCRICAO_DETALHADA,texto,100,"Semaglutida concentração: 3,2, forma farmacêutica: solução i",Descricao do item (texto livre).

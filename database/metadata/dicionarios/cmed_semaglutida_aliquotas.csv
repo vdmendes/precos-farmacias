@@ -1,0 +1,6 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+EAN,texto,100,7896004796574,"Codigo de barras (GTIN) da apresentacao, como texto de 13 digitos. Chave de ligacao entre CMED, redes e BPS (o BPS nao tem EAN)."
+PRODUTO,texto,100,OZIVY,Nome comercial em maiusculas (CMED).
+TIPO,texto,100,PF,Tipo de preco da CMED: PF (fabrica) ou PMC (consumidor).
+ALIQUOTA,texto,100,0%,"Aliquota de ICMS da coluna de preco da CMED (0%, 12%, 17%, 17,5%, 18%... 23%)."
+VALOR,numerico,100,405.9,"Preco em R$ (cmed_semaglutida_aliquotas) ou valor total da compra, QUANTIDADE x PRECO_UNITARIO, R$ (bps_limpo)."

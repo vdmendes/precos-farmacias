@@ -1,0 +1,5 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+REDE,texto,100,DROGASIL,"Codigo da rede: RAIA, DROGASIL, PANVEL, ARAUJO, PAGUEMENOS, EXTRAFARMA, DSP, PACHECO, SAOJOAO."
+EAN,texto,100,7897705203583,"Codigo de barras (GTIN) da apresentacao, como texto de 13 digitos. Chave de ligacao entre CMED, redes e BPS (o BPS nao tem EAN)."
+STATUS_CORRIGIDO,texto,100,duvida,Novo STATUS que substitui o do log.
+MOTIVO,texto,100,"R$ 445,00 e o valor do desconto de laboratorio (CPF) do Povi",Justificativa da correcao de status.

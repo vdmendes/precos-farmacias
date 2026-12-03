@@ -1,0 +1,2 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+TERMO,texto,100,semaglutida,Termo de busca por descoberta (semaglutida ou nome comercial). Nos logs: termo usado quando BUSCA = TERMO; vazio quando BUSCA = EAN.

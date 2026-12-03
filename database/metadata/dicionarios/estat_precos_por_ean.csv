@@ -1,0 +1,39 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+PRIORIDADE,numerico,100,1,"Ordem de coleta: 1 = Ozempic, Wegovy e Rybelsus (referencias); numeros maiores = marcas mais novas."
+EAN,texto,100,7897705202548,"Codigo de barras (GTIN) da apresentacao, como texto de 13 digitos. Chave de ligacao entre CMED, redes e BPS (o BPS nao tem EAN)."
+PRODUTO,texto,100,OZEMPIC,Nome comercial em maiusculas (CMED).
+ROTULO,texto,100,"Ozempic 1,34 mg/mL x 1,5 mL","Produto + apresentacao, legivel (ex.: Ozempic 1,34 mg/mL x 1,5 mL)."
+VIA,texto,100,injetavel,Via de administracao: injetavel (caneta) ou oral (comprimido).
+UNID_EMB,numerico,100,1.0,"Unidades por embalagem (canetas ou comprimidos), usadas para levar o preco do BPS a embalagem."
+PF_18,numerico,100,979.8,"Preco de Fabrica CMED com ICMS de 18%, R$ (teto de venda ao governo; sem PMVG, e o teto publico)."
+PMC_18,numerico,100,1314.37,"Preco Maximo ao Consumidor CMED com ICMS de 18%, R$."
+N_GRUPOS,numerico,100,6,Numero de grupos empresariais com preco valido para o EAN.
+PRECO_MIN,numerico,100,1279.99,"Menor preco entre grupos, R$ por embalagem."
+PRECO_MEDIANA,numerico,100,1306.0375,"Mediana entre grupos, R$ por embalagem."
+PRECO_MAX,numerico,100,1355.71,"Maior preco entre grupos, R$ por embalagem."
+R_PMC_MIN,numerico,100,0.9857,Menor preco / PMC da UF.
+R_PMC_MEDIANA,numerico,100,1.0,Mediana de preco / PMC da UF.
+R_PMC_MAX,numerico,100,1.0,Maior preco / PMC da UF.
+R_PF_MIN,numerico,100,1.3223,Menor preco / PF da UF.
+R_PF_MEDIANA,numerico,100,1.3415,Mediana de preco / PF da UF.
+R_PF_MAX,numerico,100,1.3415,Maior preco / PF da UF.
+AMPLITUDE_R$_PCT,numerico,100,0.0592,Maior / menor preco em R$ - 1 (fracao).
+AMPLITUDE_AJUST_ICMS_PCT,numerico,100,0.0145,Maior / menor R_PMC - 1 (fracao): amplitude sem o efeito do ICMS.
+GRUPO_MAIS_BARATO,texto,100,Pague Menos,Grupo empresarial com o menor preco do EAN.
+GRUPO_MAIS_CARO,texto,100,RD Saude,Grupo empresarial com o maior preco do EAN.
+GOV_BASE,texto,96,marca,"Base da comparacao com o governo: marca (>= 3 compras da marca), grupo (todas as marcas; indicativa) ou vazio (sem comparacao)."
+GOV_N,numerico,96,9.0,Compras do governo na base usada.
+GOV_QTD,numerico,96,1527.0,Quantidade comprada nessas compras.
+GOV_UF,numerico,96,6.0,UF distintas nessas compras.
+GOV_MEDIANA_EMB,numerico,96,632.19,"Mediana paga pelo governo, R$ por embalagem."
+GOV_P25_EMB,numerico,96,612.6,"P25 pago pelo governo, R$ por embalagem."
+GOV_P75_EMB,numerico,96,723.0,"P75 pago pelo governo, R$ por embalagem."
+GOV_R_PF_MEDIANA,numerico,96,0.6452,Mediana de preco pago / PF da UF da compra.
+GOV_R_PF_P25,numerico,96,0.61,P25 de preco pago / PF.
+GOV_R_PF_P75,numerico,96,0.7379,P75 de preco pago / PF.
+GOV_PCT_ACIMA_PF,numerico,96,0.0,Fracao das compras do governo acima do PF da UF.
+GOV_PRIMEIRA_COMPRA,texto,96,2024-04-01,Data da compra mais antiga na base.
+GOV_ULTIMA_COMPRA,texto,96,2026-09-17,Data da compra mais recente na base.
+RAZAO_GOV_VAREJO,numerico,96,0.4841,GOV_MEDIANA_EMB / PRECO_MEDIANA do varejo.
+DIF_R$_GOV_VAREJO,numerico,96,-673.8475,"GOV_MEDIANA_EMB - PRECO_MEDIANA, R$."
+PF_MEDIANA_VAREJO_X_GOV_PP,numerico,96,69.6242,"R_PF_MEDIANA do varejo - GOV_R_PF_MEDIANA, em pontos percentuais."

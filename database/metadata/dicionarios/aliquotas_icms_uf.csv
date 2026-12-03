@@ -1,0 +1,3 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+SIGLA_UF,texto,100,AC,Sigla da UF.
+ALIQUOTA_ICMS,texto,100,19%,"Aliquota interna de ICMS da UF (texto, ex.: 18%)."

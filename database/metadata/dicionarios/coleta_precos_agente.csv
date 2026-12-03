@@ -1,0 +1,15 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+PRIORIDADE,numerico,100,1,"Ordem de coleta: 1 = Ozempic, Wegovy e Rybelsus (referencias); numeros maiores = marcas mais novas."
+EAN,texto,100,7897705202548,"Codigo de barras (GTIN) da apresentacao, como texto de 13 digitos. Chave de ligacao entre CMED, redes e BPS (o BPS nao tem EAN)."
+PRODUTO,texto,100,OZEMPIC,Nome comercial em maiusculas (CMED).
+APRESENTACAO,texto,100,"1,34 MG/ML SOL INJ CT X 1 CAR VD TRANS X 1,5 ML + 1 SIST APL","Texto da apresentacao na CMED (concentracao, volume, caneta/comprimidos)."
+LABORATORIO,texto,100,NOVO NORDISK FARMACÊUTICA DO BRASIL LTDA,Laboratorio titular do registro (CMED).
+TIPO_DE_PRODUTO,texto,100,Biológico,"Tipo na CMED (Biologico, Novo, Similar, Generico etc.)."
+VIA,texto,100,injetavel,Via de administracao: injetavel (caneta) ou oral (comprimido).
+MG_TOTAL_CAIXA,numerico,100,2.01,Miligramas totais de semaglutida na embalagem (denominador do preco por mg).
+PMC_MAX_REF,numerico,100,1314.37,"PMC de referencia do EAN (CMED, ICMS 18%), R$. Base de RAZAO_PMC."
+PRECO_ARAUJO,numerico,50,1314.38,Preco no site (coluna de trabalho do agente; sufixo = rede).
+PRECO_DE_ARAUJO,texto,0,,"Preco ""de"" no site (coluna de trabalho)."
+STATUS_ARAUJO,texto,100,ok,Status da consulta (coluna de trabalho).
+URL_ARAUJO,texto,52,https://www.araujo.com.br/ozempic-025mg--05mg-solucao-injeta,URL do produto (coluna de trabalho).
+DATA_ARAUJO,texto,100,2026-12-02 11:37,Data da consulta (coluna de trabalho).

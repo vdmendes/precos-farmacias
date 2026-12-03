@@ -1,0 +1,15 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+PRODUTO,texto,100,OZEMPIC,Nome comercial em maiusculas (CMED).
+N_EAN_COM_PRECO,numerico,100,2,EAN do produto (ou do grupo) com preco valido no varejo.
+N_OBS_EAN_GRUPO,numerico,100,12,Observacoes EAN x grupo empresarial do produto.
+R_PMC_MIN,numerico,100,0.95,Menor preco / PMC da UF.
+R_PMC_P25,numerico,100,0.9959,P25 de preco / PMC.
+R_PMC_MEDIANA,numerico,100,1.0,Mediana de preco / PMC da UF.
+R_PMC_P75,numerico,100,1.0,P75 de preco / PMC.
+R_PMC_MAX,numerico,100,1.0,Maior preco / PMC da UF.
+R_PF_MEDIANA_VAREJO,numerico,100,1.3415,Mediana de preco / PF no varejo.
+GOV_N_COMPRAS_MARCA,numerico,100,30,Compras do governo identificadas pela marca do produto.
+GOV_R_PF_MEDIANA_MARCA,numerico,56,0.7274,Mediana de preco / PF dessas compras.
+GOV_PCT_ACIMA_PF_MARCA,numerico,56,0.0333,Fracao dessas compras acima do PF.
+RAZAO_GOV_VAREJO_MEDIANA,numerico,89,0.5311,Mediana de RAZAO_GOV_VAREJO entre os EAN do produto.
+N_EAN_COM_GOVERNO,numerico,100,2,EAN do produto com comparacao com o governo.

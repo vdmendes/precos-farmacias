@@ -1,0 +1,6 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+REDE_ID,texto,100,ARAUJO,Codigo da rede (mesmo dominio de REDE; renomeado para REDE na ingestao).
+REDE,texto,100,Drogaria Araujo,"Codigo da rede: RAIA, DROGASIL, PANVEL, ARAUJO, PAGUEMENOS, EXTRAFARMA, DSP, PACHECO, SAOJOAO."
+SITE,texto,100,https://www.araujo.com.br/,URL base do site da rede.
+BUSCA_SUGERIDA,texto,100,caixa de busca do site com o EAN,Texto sugerido para a busca no site.
+OBS,texto,0,,"Observacao livre da coleta (ex.: ""2 sellers; PRECO e o do seller padrao"")."

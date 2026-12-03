@@ -1,0 +1,20 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+EAN,texto,94,7897705202548,"Codigo de barras (GTIN) da apresentacao, como texto de 13 digitos. Chave de ligacao entre CMED, redes e BPS (o BPS nao tem EAN)."
+REDE,texto,100,ARAUJO,"Codigo da rede: RAIA, DROGASIL, PANVEL, ARAUJO, PAGUEMENOS, EXTRAFARMA, DSP, PACHECO, SAOJOAO."
+STATUS,texto,100,ok,"Resultado da consulta: ok, nao_encontrado, indisponivel (sem estoque; vale se ha preco de vitrine), exige_cep, bloqueado, duvida. Na tabela consolidada ja considera a curadoria."
+PRECO,numerico,68,1314.38,"Preco de vitrine, R$, sem login/CPF (sem desconto de laboratorio). Vazio se nao ha preco. Em bps_*: ver PRECO_UNITARIO."
+PRECO_DE,numerico,56,684.91,"Preco ""de"" (cheio, riscado) mostrado no site, R$. Igual a PRECO quando nao ha desconto. Usado tambem para inferir a aliquota implicita."
+URL,texto,68,https://www.araujo.com.br/ozempic-025mg--05mg-solucao-injeta,Pagina do produto na rede.
+DATA,texto,100,2026-12-02 11:37,Data e hora da consulta (horario local).
+EAN_CONFIRMADO,texto,13,sim,O site confirmou o EAN consultado (sim/nao).
+PRODUTO_SITE,texto,68,"Ozempic 0,25mg + 0,5mg Solução Injetável com 1 Sistema de Ap",Nome do produto como aparece no site.
+OBS,texto,65,"desconto de laboratório (via CPF) de R$ 975,00 ignorado; ven","Observacao livre da coleta (ex.: ""2 sellers; PRECO e o do seller padrao"")."
+ARQUIVO,texto,100,agente/ARAUJO/coleta_log_ARAUJO.csv,Arquivo de log de origem da linha.
+BUSCA,texto,100,EAN,Tipo de consulta: EAN (busca pelo codigo) ou TERMO (descoberta por palavra).
+TERMO,texto,40,semaglutida,Termo de busca por descoberta (semaglutida ou nome comercial). Nos logs: termo usado quando BUSCA = TERMO; vazio quando BUSCA = EAN.
+NA_LISTA_CMED,texto,94,sim,sim/nao: o EAN achado esta entre os 48 EAN da CMED (recalculado na ingestao).
+SITE,texto,71,https://www.drogariasaopaulo.com.br,URL base do site da rede.
+EAN_SITE,texto,54,7897705202548,EAN que o site mostra para o produto achado.
+DISPONIVEL,texto,56,sim,sim/nao: ha estoque no catalogo. Preco sem estoque (nao) e preco antigo e nao entra como valido.
+SELLER,texto,56,Drogaria São Paulo,"Vendedor do preco (marketplace). Quando ha varios, vale o seller padrao."
+PRECO_MIN_SELLERS,numerico,52,1314.38,"Menor preco entre os sellers com estoque, R$ (VTEX)."

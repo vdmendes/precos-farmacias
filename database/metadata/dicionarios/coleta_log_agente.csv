@@ -1,0 +1,11 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+EAN,texto,100,7897705202548,"Codigo de barras (GTIN) da apresentacao, como texto de 13 digitos. Chave de ligacao entre CMED, redes e BPS (o BPS nao tem EAN)."
+REDE_ID,texto,100,ARAUJO,Codigo da rede (mesmo dominio de REDE; renomeado para REDE na ingestao).
+STATUS,texto,100,ok,"Resultado da consulta: ok, nao_encontrado, indisponivel, exige_cep, bloqueado, duvida (decidido pelo agente)."
+PRECO,numerico,50,1314.38,"Preco de vitrine, R$, sem login/CPF (sem desconto de laboratorio). Vazio se nao ha preco. Em bps_*: ver PRECO_UNITARIO."
+PRECO_DE,texto,0,,"Preco ""de"" (cheio, riscado) mostrado no site, R$. Igual a PRECO quando nao ha desconto. Usado tambem para inferir a aliquota implicita."
+URL,texto,52,https://www.araujo.com.br/ozempic-025mg--05mg-solucao-injeta,Pagina do produto na rede.
+DATA,texto,100,2026-12-02 11:37,Data e hora da consulta (horario local).
+EAN_CONFIRMADO,texto,52,sim,O site confirmou o EAN consultado (sim/nao).
+PRODUTO_SITE,texto,52,"Ozempic 0,25mg + 0,5mg Solução Injetável com 1 Sistema de Ap",Nome do produto como aparece no site.
+OBS,texto,100,"desconto de laboratório (via CPF) de R$ 975,00 ignorado; ven","Observacao livre da coleta (ex.: ""2 sellers; PRECO e o do seller padrao"")."

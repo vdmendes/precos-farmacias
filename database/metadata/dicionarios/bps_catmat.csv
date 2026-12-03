@@ -1,0 +1,4 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+CATMAT,texto,100,611249,Codigo CATMAT do material (7 de semaglutida; ver bps_catmat).
+DESCRICAO,texto,100,"SEMAGLUTIDA, CONCENTRAÇÃO: 3,2 MG/ML, FORMA FARMACÊUTICA: SO",Descricao do codigo CATMAT.
+PDM,numerico,100,19750,Padrao descritivo de material do CATMAT.

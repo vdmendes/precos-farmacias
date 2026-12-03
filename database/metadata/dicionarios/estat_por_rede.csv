@@ -1,0 +1,10 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+GRUPO_EMPRESARIAL,texto,100,Pague Menos,Grupo dono da rede. Redes do mesmo grupo repetem catalogo/preco: contar por grupo (RD Saude = Raia+Drogasil; Pague Menos = Pague Menos+Extrafarma; DPSP = DSP+Pacheco).
+REDES,texto,100,EXTRAFARMA+PAGUEMENOS,Redes do grupo empresarial (separadas por +).
+N_EAN_COM_PRECO,numerico,100,22,EAN do produto (ou do grupo) com preco valido no varejo.
+R_PMC_MEDIANA,numerico,100,0.7062,Mediana de preco / PMC da UF.
+R_PF_MEDIANA,numerico,100,0.9473,Mediana de preco / PF da UF.
+N_EAN_MENOR_PRECO_R$,numerico,100,18,EAN em que o grupo tem o menor preco em R$.
+N_EAN_MENOR_PCT_PMC,numerico,100,17,EAN em que o grupo tem o menor preco em % do PMC.
+DESCONTO_SITE_MEDIANO,numerico,67,0.0141,"Mediana do desconto de vitrine (preco ""de"" x preco ""por""); vazio se a rede nao exibe preco ""de""."
+ALIQUOTA_IMPLICITA,texto,100,17%,"Aliquota de ICMS que a rede cobra, inferida pelo preco (ou PRECO_DE) do Ozempic/Wegovy contra o PMC da CMED (tolerancia R$ 0,05). Reflete a UF do IP do visitante."

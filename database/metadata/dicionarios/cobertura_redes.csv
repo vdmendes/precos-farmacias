@@ -1,0 +1,13 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+REDE,texto,100,ARAUJO,Codigo da rede.
+ok,numerico,100,24,Numero de EAN com status ok.
+indisponivel,numerico,100,1,Numero de EAN indisponiveis.
+duvida,numerico,100,0,Numero de EAN em duvida.
+exige_cep,numerico,100,0,Numero de EAN que exigiram CEP.
+nao_encontrado,numerico,100,23,Numero de EAN nao encontrados.
+EAN_CONSULTADOS,numerico,100,48,EAN consultados na rede (48).
+LINHAS_BLOQUEIO_ERRO,numerico,100,0,Linhas de log com bloqueio ou erro.
+TERMOS_DESCOBERTA,numerico,100,0,Linhas de log da busca por termo.
+GRUPO_EMPRESARIAL,texto,100,Araujo,Grupo dono da rede. Redes do mesmo grupo repetem catalogo/preco: contar por grupo (RD Saude = Raia+Drogasil; Pague Menos = Pague Menos+Extrafarma; DPSP = DSP+Pacheco).
+ALIQUOTA_IMPLICITA,texto,100,18%,"Aliquota de ICMS que a rede cobra, inferida pelo preco (ou PRECO_DE) do Ozempic/Wegovy contra o PMC da CMED (tolerancia R$ 0,05). Reflete a UF do IP do visitante."
+MODO,texto,100,agente,"Como a rede foi coletada: vtex (JS no console, API publica) ou agente (agente do Claude no Chrome)."

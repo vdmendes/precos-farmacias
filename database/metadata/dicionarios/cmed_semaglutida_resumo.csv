@@ -1,0 +1,12 @@
+﻿COLUNA,TIPO,PREENCHIDO_PCT,EXEMPLO,DESCRICAO
+PRODUTO,texto,100,EXTENSIOR,Nome comercial em maiusculas (CMED).
+LABORATORIO,texto,100,NOVO NORDISK FARMACÊUTICA DO BRASIL LTDA,Laboratorio titular do registro (CMED).
+TIPO_DE_PRODUTO,texto,100,Biológico,"Tipo na CMED (Biologico, Novo, Similar, Generico etc.)."
+VIA,texto,100,injetavel,Via de administracao: injetavel (caneta) ou oral (comprimido).
+N_EAN,numerico,100,4,Numero de EAN do produto.
+PMC_MIN,numerico,100,1314.37,"Menor PMC_18 do produto, R$."
+PMC_MAX,numerico,100,1314.37,"Maior PMC_18 do produto, R$."
+PMC_MG_MIN,numerico,100,326.958,"Menor PMC por mg do produto, R$/mg."
+PMC_MG_MAX,numerico,100,653.915,"Maior PMC por mg do produto, R$/mg."
+INDICE_VS_REF_MED,numerico,100,1.0,Mediana de INDICE_VS_REF do produto.
+COMERCIALIZADO_2025,booleano,100,False,True se COMERCIALIZACAO_2025 = Sim. Em cmed_semaglutida_resumo: True se algum EAN do produto foi comercializado.

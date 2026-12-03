@@ -1,0 +1,26 @@
+﻿TABELA,CAMADA,ARQUIVO_EXEMPLO,GRANULARIDADE,LINHAS_EXEMPLO,COLUNAS
+aliquotas_icms_uf,raw/_comum,raw/_comum/aliquotas_icms_uf.csv,1 linha por UF,29,2
+bps_catmat,raw,raw/semaglutida/bps/bps_catmat_semaglutida.csv,1 linha por codigo CATMAT de semaglutida,7,3
+bps_precos,raw,raw/semaglutida/bps/bps_precos_semaglutida.tsv,1 linha por item de compra publica (SIASG/Compras.gov.br),278,18
+coleta_log_vtex,raw,raw/semaglutida/redes/vtex/coleta_log_DSP.csv,1 linha por consulta (EAN ou termo) x rede; 1 arquivo por rede,119,17
+coleta_log_agente,raw,raw/semaglutida/redes/agente/ARAUJO/coleta_log_ARAUJO.csv,1 linha por consulta (EAN ou termo) x rede; 1 arquivo por rede,48,10
+coleta_precos_agente,raw,raw/semaglutida/redes/agente/ARAUJO/coleta_precos_ARAUJO.csv,1 linha por EAN (planilha de trabalho do agente),48,14
+rede_agente,raw,raw/semaglutida/redes/agente/ARAUJO/rede_ARAUJO.csv,1 linha (cadastro da rede),1,5
+correcoes_precos,raw,raw/semaglutida/curadoria/correcoes_precos.csv,1 linha por correcao de status (REDE x EAN),9,4
+eans_semaglutida,processed,processed/semaglutida/eans_semaglutida.csv,1 linha por EAN da CMED (48),48,34
+termos_busca,processed,processed/semaglutida/termos_busca.csv,1 linha por termo de descoberta (13),13,1
+cmed_semaglutida_aliquotas,processed,processed/semaglutida/cmed_semaglutida_aliquotas.csv,1 linha por EAN x tipo de preco (PF/PMC) x aliquota de ICMS,1248,5
+cmed_semaglutida_investigacao,processed,processed/semaglutida/cmed_semaglutida_investigacao.csv,1 linha por EAN da CMED (48),48,44
+cmed_semaglutida_resumo,processed,processed/semaglutida/cmed_semaglutida_resumo.csv,1 linha por produto x laboratorio x via,12,11
+precos_redes_semaglutida_log,processed,processed/semaglutida/precos_redes_semaglutida_log.csv,"1 linha por linha dos logs (auditoria, sem deduplicar)",786,19
+precos_redes_semaglutida,processed,processed/semaglutida/precos_redes_semaglutida.csv,1 linha por EAN x rede (consulta mais valida),432,30
+eans_fora_da_cmed,processed,processed/semaglutida/eans_fora_da_cmed.csv,1 linha por rede x EAN achado na busca por termo que nao esta na CMED,54,10
+cobertura_redes,processed,processed/semaglutida/cobertura_redes.csv,1 linha por rede,9,12
+bps_limpo,processed,processed/semaglutida/bps_limpo.csv,"1 linha por item de compra do BPS, com flags de qualidade",278,40
+bps_resumo,processed,processed/semaglutida/bps_resumo.csv,1 linha por grupo de compra (via x concentracao x volume),12,21
+bps_resumo_marca,processed,processed/semaglutida/bps_resumo_marca.csv,1 linha por marca base x via,8,21
+estat_obs_ean_grupo,outputs/estatisticas,../outputs/estatisticas/semaglutida/estat_obs_ean_grupo.csv,1 linha por EAN x grupo empresarial (mediana das redes do grupo); base de todas as estatisticas,142,9
+estat_precos_por_ean,outputs/estatisticas,../outputs/estatisticas/semaglutida/estat_precos_por_ean.csv,1 linha por EAN com preco no varejo (25): distribuicao entre grupos e comparacao com o governo,25,38
+estat_por_produto,outputs/estatisticas,../outputs/estatisticas/semaglutida/estat_por_produto.csv,1 linha por produto (9),9,14
+estat_por_rede,outputs/estatisticas,../outputs/estatisticas/semaglutida/estat_por_rede.csv,1 linha por grupo empresarial (6),6,9
+bps_x_cmed_por_ean,processed,processed/semaglutida/bps_x_cmed_por_ean.csv,"1 linha por EAN da CMED (48), com o que o setor publico pagou pelo grupo",48,27
